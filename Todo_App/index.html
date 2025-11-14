@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo App</title>
+    <link rel="stylesheet" href="./todo.css">
+</head>
+<body>
+   <div class="todo-containor">
+    
+    <div class="todo-input">
+       <span>Todo App</span>
+       
+       <form>
+         <input type="text" placeholder="Enter items..." id="input">
+         <button id="add-todo-btn">Add Todo</button>
+       </form>
+    </div>
+  <div class="display-task">
+      <span class="pending" >
+        Pending : <p id="pending">0</p>
+      </span>
+      <span class="complete" >
+        Completed : <p id="complete">0</p>
+      </span>
+      <span class="total">
+        Total :  <p id="total-task">0</p>
+      </span>
+    </div>
+  <div class="todo-data">
+<table id="table">
+    <tr>
+        <th class="count">S/No.</th>
+        <th class="items">Todo Items</th>
+        <th class="status">Status</th>
+        <th class="action">Action</th>
+    </tr>    
+</table>
+
+<ol id="list-data">
+
+  <!-- <li> -->
+    <!-- <span class="serial-number">1</span>
+    <div class="input-item">
+        <input type="checkbox">
+        <p>Burger</p>
+    </div> -->
+    <!-- <div class="status">
+        <span class="pending">Pending</span>
+        <span class="complete">Complete</span>
+    </div> -->
+<!-- 
+    <div class="action">
+        <button class="edit">Edit</button>
+        <button class="delete">Delete</button>
+    </div> -->
+  <!-- </li> -->
+  
+</ol>
+</div>
+    </div>
+    <script src="./todo.js"></script>
+</body>
+</html>

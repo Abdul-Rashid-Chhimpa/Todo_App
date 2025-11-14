@@ -1,0 +1,234 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.todo-containor{
+    border: 0.1px solid red;
+    width: auto;
+    height:auto;
+    margin: 10px 10px 10px;
+}
+.todo-containor .todo-input{
+    border-bottom:0.1px solid rgba(0, 128, 0, 0.29);
+    margin-top: 5px;
+    margin-bottom: 5px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+.todo-containor .display-task{
+/* border:0.1px solid red; */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+gap: 10px;
+}
+.todo-containor .display-task .pending{
+    display: flex;
+    flex-direction: row;
+    padding: 5px;
+    gap: 5px;
+    font-size: 1rem;
+    color: red;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: bold;
+}
+.todo-containor .display-task .complete{
+    display: flex;
+    flex-direction: row;
+    padding: 5px;
+    gap: 5px;
+    font-size: 1rem;
+    color: green;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: bold;
+}
+.todo-containor .display-task .total{
+    display: flex;
+    flex-direction: row;
+    padding: 5px;
+    color: slateblue;
+    gap: 5px;
+    font-size: 1rem;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: bold;
+}
+.todo-containor .display-task p{
+    font-weight: 500;
+}
+
+.todo-containor .todo-input span{
+    font-size: 2rem;
+    font-weight: bold;
+    color: slateblue;
+}
+
+.todo-containor .todo-input form input{
+padding: 6px 20px;
+margin-bottom: 5px;
+cursor: pointer;
+border: 0.1px solid rgba(128, 128, 128, 0.438);
+outline: none;
+border-radius: 4px;
+font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.todo-containor .todo-input form button{
+    padding: 6px 10px;
+    cursor: pointer;
+    border: 0.1px solid rgba(0, 0, 0, 0.336);
+    border-radius: 4px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: slateblue;
+}
+.todo-containor .todo-input form button:hover{
+    background-color: slateblue;
+    transition: 0.2s linear;
+    color: white;
+}
+
+
+/* Todo Data */
+.todo-containor
+.todo-data{
+    /* border:0.1px solid black; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+   padding: 5px;
+}
+
+.todo-containor .todo-data table{
+/* border: 0.1px solid red; */
+width: 650px;
+}
+
+.todo-containor .todo-data table tr .count{
+    border-bottom: 2px solid green;
+    padding: 5px;
+    font-weight: bold;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    width: 20px;
+}
+.todo-containor .todo-data table tr .items{
+    border-bottom: 2px solid green;
+    padding: 5px;
+    font-weight: bold;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    width: 250px;
+}
+.todo-containor .todo-data table tr .status{
+    border-bottom: 2px solid green;
+    padding: 5px;
+    font-weight: bold;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    width: 200px;
+}
+.todo-containor .todo-data table tr .action{
+    border-bottom: 2px solid green;
+    padding: 5px;
+    font-weight: bold;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    width: 150px;
+}
+
+/* table data */
+
+
+ol{
+    /* border: 0.1px solid red; */
+}
+ol li{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 600px;
+    padding: 5px;
+
+}
+ol li .serial-number{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: bold;
+    font-size: 1rem;
+}
+ol li .input-item{
+    /* border: 0.1px solid green; */
+    /* width: 100%; */
+    display: flex;
+    flex-direction: row;
+    justify-content:center;
+    align-items: center;
+    gap: 10px;
+    padding: 5px;
+}
+ol li .input-item input{
+    cursor: pointer;
+}
+ol li .input-item p{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 500;
+    color: purple;
+}
+ol li .status{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    /* border: 0.1px solid red; */
+    display: flex;
+    flex-direction: column;
+    padding: 5px;
+    gap: 5px;
+    /* background-color: rgba(255, 0, 0, 0.292); */
+    color: rgba(0, 0, 0, 0.68);
+}
+ol li .status .pending{
+    /* border: 0.1px solid black; */
+    text-align:center ;
+    padding: 4px;
+    font-size: 0.9rem;
+    border-radius: 10cm;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background-color: rgba(255, 0, 0, 0.493);
+    color: rgba(0, 0, 0, 0.674);
+    font-weight: 500;
+}
+ol li .status .complete{
+    /* border: 0.1px solid black; */
+    text-align:center ;
+    padding: 4px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      text-align: center;
+      border-radius: 10cm;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background-color: rgba(0, 128, 0, 0.68);
+    color: white;
+}
+ol li .action{
+    /* border:0.1px solid black; */
+    padding: 5px;
+}
+ol li .action .edit{
+    padding: 5px 7px;
+    cursor: pointer;
+    border: none;
+    outline: none;
+    border-radius: 3px;
+    background-color: rgba(90, 161, 205, 0.658);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 500;
+}
+ol li .action .delete{
+    padding: 5px 15px;
+    cursor: pointer;
+        border: none;
+    outline: none;
+    border-radius: 3px;
+    background-color: rgba(255, 0, 0, 0.616);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 500;
+}
